@@ -32,6 +32,7 @@ Bring a laptop, and read or browse the suggested material beforehand. We read or
 
 | Date | Topic | Lead |
 |---|---|---|
+| 10/17 | Co-Designing intelligence and systems | UCC |
 | 10/10 | Timely journey through real-time ([pre-reading](https://www.dca.ufrn.br/~affonso/DCA_STR/aulas/stankovic.pdf)) | Anton Njavro, PhD Cand. @ BU CS |
 | 10/09 | Modern AI Accelerator Architectures | Guest speaker from [Etched](https://www.etched.com/) |
 | 10/03 | Computer Networking from L1-L7 | Ethan Carter Edwards |
