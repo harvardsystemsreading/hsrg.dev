@@ -32,6 +32,8 @@ Bring a laptop, and read or browse the suggested material beforehand. We read or
 
 | Date | Topic | Lead |
 |---|---|---|
+| 11/14 | Async RL | Emmanuel Rassou |
+| 11/07 | Boston-area Nix Meetup @ MIT | Ethan Carter Edwards |
 | 10/24 | Dynamic Binary Translation | Heorhii Ambartsumov |
 | 10/17 | Co-Designing intelligence and systems | UCC |
 | 10/10 | Timely journey through real-time ([pre-reading](https://www.dca.ufrn.br/~affonso/DCA_STR/aulas/stankovic.pdf)) | Anton Njavro, PhD Cand. @ BU CS |
