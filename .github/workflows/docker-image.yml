@@ -22,6 +22,7 @@ jobs:
       meta-tags: |
         type=raw,value=latest,enable={{is_default_branch}}
         type=sha
+        type=raw,value=${{ github.run_number }}-{{sha}},enable={{is_default_branch}}
     secrets:
       registry-auths: |
         - registry: docker.io
